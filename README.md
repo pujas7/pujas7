@@ -1,6 +1,6 @@
 # Hi 👋, I'm Pooja Somishetti
 
-### Data Engineer | Python • SQL • Spark • Airflow — Integrating AI/ML into Data Pipelines| Open to Data Engineer &  ML Opportunities
+### Software Engineer | Python • SQL • Spark • Airflow — Integrating AI/ML into Data Pipelines| Open to Software Engineer, Data Engineer &  ML Opportunities
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pujas7&label=Profile views&color=0e75b6&style=flat" alt="pujas7" /> </p>
 
